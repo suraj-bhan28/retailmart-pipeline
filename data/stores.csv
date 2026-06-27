@@ -1,0 +1,9 @@
+store_id,store_name,city,region
+S001,RetailMart Connaught,Delhi,North
+S002,RetailMart Lajpat,Delhi,North
+S003,RetailMart Bandra,Mumbai,West
+S004,RetailMart Andheri,Mumbai,West
+S005,RetailMart MG Road,Bangalore,South
+S006,RetailMart Koramangala,Bangalore,South
+S007,RetailMart Park Street,Kolkata,East
+S008,RetailMart Salt Lake,Kolkata,East

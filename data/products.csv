@@ -1,0 +1,11 @@
+product_id,product_name,category,price
+P001,Rice 5kg,Groceries,250.00
+P002,Wheat Flour 2kg,Groceries,85.00
+P003,Sunflower Oil 1L,Groceries,145.00
+P004,Biscuits Pack,Snacks,40.00
+P005,Chips Large,Snacks,60.00
+P006,Shampoo 200ml,Personal Care,180.00
+P007,Soap Bar Pack,Personal Care,90.00
+P008,Notebook A4,Stationery,120.00
+P009,Ball Pen Set,Stationery,55.00
+P010,Detergent 1kg,Household,210.00
